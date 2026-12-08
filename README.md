@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**sai045reddy/sai045reddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sai Varun Reddy 👋
 
-Here are some ideas to get you started:
+🎓 First-Year B.Tech ECE Student at KL University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer | Web Development Enthusiast
+
+## About Me
+- 🌱 Learning HTML, CSS and JavaScript.
+- 💡 Interested in Artificial Intelligence and Web Development.
+- 🚀 Building practical projects to solve real-world problems.
+- 🤝 Interested in collaboration and learning new technologies.
+
+## My Projects
+- Attendance Management Using AI
+- Road Shield AI
+- Family Connect Web Application
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/sai-reddy-005320440/
+- GitHub: https://github.com/sai045reddy
